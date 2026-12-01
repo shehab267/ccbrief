@@ -46,7 +46,7 @@
     "prepublishOnly": "npm test"
   },
   "dependencies": {
-    "string-width": "^8.2.2"
+    "string-width": "^9.0.0"
   },
   "devDependencies": {
     "esbuild": "^0.28.1"
